@@ -1,0 +1,139 @@
+{
+  "request": "Нужны 300 м кабеля КБ-025, 20 автоматов 16 А и 200 м гофры ГФ-20. Пришлите цены и наличие.",
+  "currency": "RUB",
+  "items": [
+    {
+      "source": "300 м кабеля КБ-025",
+      "quantity": 300,
+      "unit": "м",
+      "filters": {
+        "sku": "КБ-025"
+      },
+      "candidates": [
+        {
+          "section": 2.5,
+          "sku": "КБ-025",
+          "pack": 1,
+          "name": "Кабель ВВГнг 3x2.5",
+          "stock": 500,
+          "cores": 3,
+          "unit": "м",
+          "kind": "ВВГнг",
+          "description": "Провод для подключения электрооборудования",
+          "category": "CAB",
+          "price": 272
+        }
+      ],
+      "status": "exact"
+    },
+    {
+      "source": "20 автоматов 16 А",
+      "quantity": 20,
+      "unit": "шт",
+      "filters": {
+        "category": "AUT",
+        "amps": 16
+      },
+      "candidates": [
+        {
+          "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+          "category": "AUT",
+          "price": 579,
+          "curve": "C",
+          "sku": "AUT-018",
+          "pack": 1,
+          "amps": 16,
+          "poles": 1,
+          "name": "Автоматический выключатель Schneider C16 1P",
+          "unit": "шт",
+          "stock": 85,
+          "brand": "Schneider",
+          "similarity": 0.8784
+        },
+        {
+          "unit": "шт",
+          "category": "AUT",
+          "sku": "AUT-024",
+          "stock": 187,
+          "brand": "Schneider",
+          "price": 801,
+          "name": "Автоматический выключатель Schneider C16 4P",
+          "pack": 1,
+          "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+          "poles": 4,
+          "curve": "C",
+          "amps": 16,
+          "similarity": 0.877
+        },
+        {
+          "amps": 16,
+          "price": 542,
+          "brand": "Schneider",
+          "pack": 1,
+          "category": "AUT",
+          "sku": "AUT-017",
+          "poles": 1,
+          "curve": "B",
+          "unit": "шт",
+          "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+          "stock": 68,
+          "name": "Автоматический выключатель Schneider B16 1P",
+          "similarity": 0.8762
+        },
+        {
+          "name": "Автоматический выключатель Schneider C16 2P",
+          "category": "AUT",
+          "stock": 500,
+          "brand": "Schneider",
+          "curve": "C",
+          "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+          "sku": "АВ-16-2",
+          "amps": 16,
+          "unit": "шт",
+          "poles": 2,
+          "price": 653,
+          "pack": 1,
+          "similarity": 0.8756
+        },
+        {
+          "amps": 16,
+          "pack": 1,
+          "brand": "Schneider",
+          "poles": 4,
+          "name": "Автоматический выключатель Schneider B16 4P",
+          "curve": "B",
+          "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+          "unit": "шт",
+          "stock": 170,
+          "category": "AUT",
+          "sku": "AUT-023",
+          "price": 764,
+          "similarity": 0.8753
+        }
+      ],
+      "status": "ambiguous"
+    },
+    {
+      "source": "200 м гофры ГФ-20",
+      "quantity": 200,
+      "unit": "м",
+      "filters": {
+        "sku": "ГФ-20"
+      },
+      "candidates": [
+        {
+          "diameter": 20,
+          "description": "Труба гофрированная для защиты кабеля",
+          "pack": 100,
+          "name": "Гофра 20 мм ПВХ лёгкая",
+          "category": "GOF",
+          "stock": 500,
+          "price": 1378,
+          "sku": "ГФ-20",
+          "unit": "бухта"
+        }
+      ],
+      "status": "exact"
+    }
+  ]
+}
