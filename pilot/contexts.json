@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "Т01",
+    "context": {
+      "request": "КБ-025 — 300 м",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "КБ-025 — 300 м",
+          "quantity": 300,
+          "unit": "м",
+          "filters": {
+            "sku": "КБ-025"
+          },
+          "candidates": [
+            {
+              "name": "Кабель ВВГнг 3x2.5",
+              "section": 2.5,
+              "cores": 3,
+              "category": "CAB",
+              "stock": 500,
+              "kind": "ВВГнг",
+              "price": 272,
+              "unit": "м",
+              "description": "Провод для подключения электрооборудования",
+              "sku": "КБ-025",
+              "pack": 1
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.001102958805859089
+  },
+  {
+    "id": "Т02",
+    "context": {
+      "request": "ав-16-2",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "ав-16-2",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "sku": "АВ-16-2"
+          },
+          "candidates": [
+            {
+              "sku": "АВ-16-2",
+              "category": "AUT",
+              "amps": 16,
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "price": 653,
+              "stock": 500,
+              "poles": 2,
+              "curve": "C",
+              "unit": "шт",
+              "name": "Автоматический выключатель Schneider C16 2P",
+              "pack": 1,
+              "brand": "Schneider"
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.00019616680219769478
+  },
+  {
+    "id": "Т03",
+    "context": {
+      "request": "Кабель ВВГнг 3х2,5",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Кабель ВВГнг 3х2,5",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "CAB",
+            "cores": 3,
+            "section": 2.5,
+            "kind": "ВВГнг"
+          },
+          "candidates": [
+            {
+              "price": 272,
+              "unit": "м",
+              "section": 2.5,
+              "stock": 500,
+              "description": "Провод для подключения электрооборудования",
+              "pack": 1,
+              "kind": "ВВГнг",
+              "sku": "КБ-025",
+              "name": "Кабель ВВГнг 3x2.5",
+              "category": "CAB",
+              "cores": 3,
+              "similarity": 0.9297
+            }
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    "rag_s": 0.21401325007900596
+  },
+  {
+    "id": "Т04",
+    "context": {
+      "request": "Автомат 16 ампер — 20 шт",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Автомат 16 ампер — 20 шт",
+          "quantity": 20,
+          "unit": "шт",
+          "filters": {
+            "category": "AUT",
+            "amps": 16
+          },
+          "candidates": [
+            {
+              "unit": "шт",
+              "poles": 4,
+              "name": "Автоматический выключатель Schneider C16 4P",
+              "sku": "AUT-024",
+              "stock": 187,
+              "brand": "Schneider",
+              "price": 801,
+              "pack": 1,
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "curve": "C",
+              "category": "AUT",
+              "amps": 16,
+              "similarity": 0.8698
+            },
+            {
+              "pack": 1,
+              "poles": 1,
+              "unit": "шт",
+              "price": 579,
+              "category": "AUT",
+              "amps": 16,
+              "curve": "C",
+              "sku": "AUT-018",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "stock": 85,
+              "brand": "Schneider",
+              "name": "Автоматический выключатель Schneider C16 1P",
+              "similarity": 0.8696
+            },
+            {
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "unit": "шт",
+              "name": "Автоматический выключатель IEK C16 4P",
+              "category": "AUT",
+              "curve": "C",
+              "poles": 4,
+              "sku": "AUT-104",
+              "brand": "IEK",
+              "amps": 16,
+              "stock": 345,
+              "pack": 1,
+              "price": 1861,
+              "similarity": 0.8693
+            },
+            {
+              "name": "Автоматический выключатель IEK C16 1P",
+              "poles": 1,
+              "price": 1639,
+              "unit": "шт",
+              "brand": "IEK",
+              "pack": 1,
+              "stock": 243,
+              "amps": 16,
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "category": "AUT",
+              "curve": "C",
+              "sku": "AUT-098",
+              "similarity": 0.8692
+            },
+            {
+              "category": "AUT",
+              "pack": 1,
+              "curve": "B",
+              "poles": 4,
+              "name": "Автоматический выключатель Schneider B16 4P",
+              "sku": "AUT-023",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "amps": 16,
+              "price": 764,
+              "brand": "Schneider",
+              "unit": "шт",
+              "stock": 170,
+              "similarity": 0.869
+            }
+          ],
+          "status": "ambiguous"
+        }
+      ]
+    },
+    "rag_s": 0.00990166561678052
+  },
+  {
+    "id": "Т05",
+    "context": {
+      "request": "Гофра 20 мм — 200 м",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Гофра 20 мм — 200 м",
+          "quantity": 200,
+          "unit": "м",
+          "filters": {
+            "category": "GOF",
+            "diameter": 20
+          },
+          "candidates": [
+            {
+              "price": 1415,
+              "sku": "GOF-006",
+              "stock": 355,
+              "name": "Гофра 20 мм ПВХ тяжёлая",
+              "category": "GOF",
+              "pack": 100,
+              "diameter": 20,
+              "unit": "бухта",
+              "description": "Труба гофрированная для защиты кабеля",
+              "similarity": 0.8971
+            },
+            {
+              "pack": 100,
+              "unit": "бухта",
+              "diameter": 20,
+              "name": "Гофра 20 мм ПНД тяжёлая",
+              "price": 1489,
+              "category": "GOF",
+              "description": "Труба гофрированная для защиты кабеля",
+              "sku": "GOF-008",
+              "stock": 389,
+              "similarity": 0.8954
+            },
+            {
+              "unit": "бухта",
+              "diameter": 20,
+              "stock": 500,
+              "price": 1378,
+              "pack": 100,
+              "name": "Гофра 20 мм ПВХ лёгкая",
+              "category": "GOF",
+              "sku": "ГФ-20",
+              "description": "Труба гофрированная для защиты кабеля",
+              "similarity": 0.8948
+            },
+            {
+              "category": "GOF",
+              "price": 1452,
+              "description": "Труба гофрированная для защиты кабеля",
+              "unit": "бухта",
+              "stock": 372,
+              "name": "Гофра 20 мм ПНД лёгкая",
+              "diameter": 20,
+              "sku": "GOF-007",
+              "pack": 100,
+              "similarity": 0.8923
+            }
+          ],
+          "status": "ambiguous"
+        }
+      ]
+    },
+    "rag_s": 0.007511666044592857
+  },
+  {
+    "id": "Т06",
+    "context": {
+      "request": "Белая двойная розетка",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Белая двойная розетка",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "SOC",
+            "color": "белый",
+            "count": 2
+          },
+          "candidates": [
+            {
+              "stock": 197,
+              "category": "SOC",
+              "description": "Подключение бытовых приборов",
+              "name": "Розетка двойная, цвет белый, серия 2",
+              "sku": "SOC-006",
+              "color": "белый",
+              "price": 355,
+              "count": 2,
+              "unit": "шт",
+              "pack": 1,
+              "similarity": 0.9128
+            },
+            {
+              "unit": "шт",
+              "category": "SOC",
+              "stock": 180,
+              "description": "Подключение бытовых приборов",
+              "name": "Розетка двойная, цвет белый, серия 1",
+              "count": 2,
+              "price": 318,
+              "sku": "SOC-005",
+              "color": "белый",
+              "pack": 1,
+              "similarity": 0.9049
+            },
+            {
+              "price": 392,
+              "category": "SOC",
+              "pack": 1,
+              "count": 2,
+              "description": "Подключение бытовых приборов",
+              "name": "Розетка двойная, цвет белый, серия 3",
+              "color": "белый",
+              "stock": 214,
+              "unit": "шт",
+              "sku": "SOC-007",
+              "similarity": 0.8948
+            },
+            {
+              "count": 2,
+              "price": 429,
+              "stock": 231,
+              "color": "белый",
+              "category": "SOC",
+              "description": "Подключение бытовых приборов",
+              "name": "Розетка двойная, цвет белый, серия 4",
+              "sku": "SOC-008",
+              "unit": "шт",
+              "pack": 1,
+              "similarity": 0.894
+            }
+          ],
+          "status": "ambiguous"
+        }
+      ]
+    },
+    "rag_s": 0.008481999859213829
+  },
+  {
+    "id": "С01",
+    "context": {
+      "request": "ВВГнг 3 × 2.5",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "ВВГнг 3 × 2.5",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "CAB",
+            "cores": 3,
+            "section": 2.5,
+            "kind": "ВВГнг"
+          },
+          "candidates": [
+            {
+              "category": "CAB",
+              "unit": "м",
+              "cores": 3,
+              "sku": "КБ-025",
+              "stock": 500,
+              "section": 2.5,
+              "price": 272,
+              "name": "Кабель ВВГнг 3x2.5",
+              "kind": "ВВГнг",
+              "pack": 1,
+              "description": "Провод для подключения электрооборудования",
+              "similarity": 0.9011
+            }
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    "rag_s": 0.006470124702900648
+  },
+  {
+    "id": "С02",
+    "context": {
+      "request": "Шнайдер автомат С16 2P",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Шнайдер автомат С16 2P",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "AUT",
+            "curve": "C",
+            "amps": 16,
+            "poles": 2,
+            "brand": "Schneider"
+          },
+          "candidates": [
+            {
+              "poles": 2,
+              "name": "Автоматический выключатель Schneider C16 2P",
+              "sku": "АВ-16-2",
+              "price": 653,
+              "pack": 1,
+              "brand": "Schneider",
+              "amps": 16,
+              "category": "AUT",
+              "curve": "C",
+              "unit": "шт",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "stock": 500,
+              "similarity": 0.8975
+            }
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    "rag_s": 0.008110541384667158
+  },
+  {
+    "id": "С03",
+    "context": {
+      "request": "Устройство для защиты сети от перегрузки",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Устройство для защиты сети от перегрузки",
+          "quantity": null,
+          "unit": null,
+          "filters": {},
+          "candidates": [
+            {
+              "brand": "IEK",
+              "pack": 1,
+              "name": "Автоматический выключатель IEK C32 1P",
+              "price": 627,
+              "sku": "AUT-122",
+              "description": "Автомат на 32 ампер для защиты сети от перегрузки и короткого замыкания",
+              "amps": 32,
+              "category": "AUT",
+              "curve": "C",
+              "stock": 50,
+              "unit": "шт",
+              "poles": 1,
+              "similarity": 0.8784
+            },
+            {
+              "amps": 32,
+              "poles": 2,
+              "category": "AUT",
+              "sku": "AUT-124",
+              "stock": 84,
+              "name": "Автоматический выключатель IEK C32 2P",
+              "unit": "шт",
+              "brand": "IEK",
+              "price": 701,
+              "curve": "C",
+              "description": "Автомат на 32 ампер для защиты сети от перегрузки и короткого замыкания",
+              "pack": 1,
+              "similarity": 0.8781
+            },
+            {
+              "brand": "IEK",
+              "curve": "B",
+              "price": 590,
+              "sku": "AUT-121",
+              "poles": 1,
+              "description": "Автомат на 32 ампер для защиты сети от перегрузки и короткого замыкания",
+              "name": "Автоматический выключатель IEK B32 1P",
+              "amps": 32,
+              "stock": 33,
+              "category": "AUT",
+              "unit": "шт",
+              "pack": 1,
+              "similarity": 0.8778
+            },
+            {
+              "name": "Автоматический выключатель IEK C32 3P",
+              "description": "Автомат на 32 ампер для защиты сети от перегрузки и короткого замыкания",
+              "brand": "IEK",
+              "pack": 1,
+              "poles": 3,
+              "category": "AUT",
+              "unit": "шт",
+              "curve": "C",
+              "stock": 118,
+              "sku": "AUT-126",
+              "price": 775,
+              "amps": 32,
+              "similarity": 0.8777
+            },
+            {
+              "sku": "AUT-123",
+              "price": 664,
+              "description": "Автомат на 32 ампер для защиты сети от перегрузки и короткого замыкания",
+              "brand": "IEK",
+              "name": "Автоматический выключатель IEK B32 2P",
+              "stock": 67,
+              "amps": 32,
+              "poles": 2,
+              "curve": "B",
+              "pack": 1,
+              "category": "AUT",
+              "unit": "шт",
+              "similarity": 0.8775
+            }
+          ],
+          "status": "needs_review"
+        }
+      ]
+    },
+    "rag_s": 0.008067999966442585
+  },
+  {
+    "id": "С04",
+    "context": {
+      "request": "Нужны 300 м кабеля КБ-025, 20 автоматов 16 А и 200 м гофры ГФ-20. Пришлите цены и наличие.",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "300 м кабеля КБ-025",
+          "quantity": 300,
+          "unit": "м",
+          "filters": {
+            "sku": "КБ-025"
+          },
+          "candidates": [
+            {
+              "category": "CAB",
+              "unit": "м",
+              "price": 272,
+              "stock": 500,
+              "description": "Провод для подключения электрооборудования",
+              "pack": 1,
+              "cores": 3,
+              "name": "Кабель ВВГнг 3x2.5",
+              "section": 2.5,
+              "sku": "КБ-025",
+              "kind": "ВВГнг"
+            }
+          ],
+          "status": "exact"
+        },
+        {
+          "source": "20 автоматов 16 А",
+          "quantity": 20,
+          "unit": "шт",
+          "filters": {
+            "category": "AUT",
+            "amps": 16
+          },
+          "candidates": [
+            {
+              "category": "AUT",
+              "brand": "Schneider",
+              "sku": "AUT-018",
+              "curve": "C",
+              "amps": 16,
+              "stock": 85,
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "pack": 1,
+              "unit": "шт",
+              "name": "Автоматический выключатель Schneider C16 1P",
+              "poles": 1,
+              "price": 579,
+              "similarity": 0.8784
+            },
+            {
+              "pack": 1,
+              "name": "Автоматический выключатель Schneider C16 4P",
+              "sku": "AUT-024",
+              "curve": "C",
+              "amps": 16,
+              "poles": 4,
+              "unit": "шт",
+              "price": 801,
+              "category": "AUT",
+              "stock": 187,
+              "brand": "Schneider",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "similarity": 0.877
+            },
+            {
+              "pack": 1,
+              "curve": "B",
+              "sku": "AUT-017",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "amps": 16,
+              "category": "AUT",
+              "stock": 68,
+              "name": "Автоматический выключатель Schneider B16 1P",
+              "brand": "Schneider",
+              "poles": 1,
+              "price": 542,
+              "unit": "шт",
+              "similarity": 0.8762
+            },
+            {
+              "price": 653,
+              "brand": "Schneider",
+              "poles": 2,
+              "curve": "C",
+              "sku": "АВ-16-2",
+              "stock": 500,
+              "name": "Автоматический выключатель Schneider C16 2P",
+              "amps": 16,
+              "category": "AUT",
+              "unit": "шт",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "pack": 1,
+              "similarity": 0.8756
+            },
+            {
+              "price": 764,
+              "pack": 1,
+              "category": "AUT",
+              "name": "Автоматический выключатель Schneider B16 4P",
+              "poles": 4,
+              "sku": "AUT-023",
+              "stock": 170,
+              "curve": "B",
+              "brand": "Schneider",
+              "unit": "шт",
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "amps": 16,
+              "similarity": 0.8753
+            }
+          ],
+          "status": "ambiguous"
+        },
+        {
+          "source": "200 м гофры ГФ-20",
+          "quantity": 200,
+          "unit": "м",
+          "filters": {
+            "sku": "ГФ-20"
+          },
+          "candidates": [
+            {
+              "category": "GOF",
+              "diameter": 20,
+              "sku": "ГФ-20",
+              "price": 1378,
+              "stock": 500,
+              "unit": "бухта",
+              "pack": 100,
+              "description": "Труба гофрированная для защиты кабеля",
+              "name": "Гофра 20 мм ПВХ лёгкая"
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.007704749703407288
+  },
+  {
+    "id": "С05",
+    "context": {
+      "request": "1. КБ-025 — 300 м\n2. АВ-16-2 — 20 шт\n3. ГФ-20 — 200 м",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "КБ-025 — 300 м",
+          "quantity": 300,
+          "unit": "м",
+          "filters": {
+            "sku": "КБ-025"
+          },
+          "candidates": [
+            {
+              "pack": 1,
+              "name": "Кабель ВВГнг 3x2.5",
+              "description": "Провод для подключения электрооборудования",
+              "sku": "КБ-025",
+              "unit": "м",
+              "price": 272,
+              "category": "CAB",
+              "cores": 3,
+              "stock": 500,
+              "kind": "ВВГнг",
+              "section": 2.5
+            }
+          ],
+          "status": "exact"
+        },
+        {
+          "source": "АВ-16-2 — 20 шт",
+          "quantity": 20,
+          "unit": "шт",
+          "filters": {
+            "sku": "АВ-16-2"
+          },
+          "candidates": [
+            {
+              "pack": 1,
+              "brand": "Schneider",
+              "sku": "АВ-16-2",
+              "name": "Автоматический выключатель Schneider C16 2P",
+              "category": "AUT",
+              "curve": "C",
+              "price": 653,
+              "poles": 2,
+              "description": "Автомат на 16 ампер для защиты сети от перегрузки и короткого замыкания",
+              "stock": 500,
+              "unit": "шт",
+              "amps": 16
+            }
+          ],
+          "status": "exact"
+        },
+        {
+          "source": "ГФ-20 — 200 м",
+          "quantity": 200,
+          "unit": "м",
+          "filters": {
+            "sku": "ГФ-20"
+          },
+          "candidates": [
+            {
+              "price": 1378,
+              "stock": 500,
+              "unit": "бухта",
+              "pack": 100,
+              "description": "Труба гофрированная для защиты кабеля",
+              "category": "GOF",
+              "sku": "ГФ-20",
+              "name": "Гофра 20 мм ПВХ лёгкая",
+              "diameter": 20
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.0004470832645893097
+  },
+  {
+    "id": "С06",
+    "context": {
+      "request": "УЗО 16 А 30 мА 2P",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "УЗО 16 А 30 мА 2P",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "RCD",
+            "amps": 16,
+            "poles": 2
+          },
+          "candidates": [
+            {
+              "price": 144,
+              "stock": 43,
+              "description": "Отключение при утечке тока",
+              "ma": 30,
+              "name": "УЗО 16 А 30 мА 2P",
+              "unit": "шт",
+              "amps": 16,
+              "poles": 2,
+              "category": "RCD",
+              "sku": "RCD-003",
+              "pack": 1,
+              "similarity": 0.8804
+            },
+            {
+              "ma": 10,
+              "unit": "шт",
+              "description": "Отключение при утечке тока",
+              "price": 70,
+              "name": "УЗО 16 А 10 мА 2P",
+              "category": "RCD",
+              "pack": 1,
+              "stock": 9,
+              "sku": "RCD-001",
+              "poles": 2,
+              "amps": 16,
+              "similarity": 0.868
+            },
+            {
+              "unit": "шт",
+              "poles": 2,
+              "description": "Отключение при утечке тока",
+              "pack": 1,
+              "category": "RCD",
+              "price": 292,
+              "stock": 111,
+              "ma": 300,
+              "name": "УЗО 16 А 300 мА 2P",
+              "amps": 16,
+              "sku": "RCD-007",
+              "similarity": 0.8658
+            },
+            {
+              "description": "Отключение при утечке тока",
+              "unit": "шт",
+              "category": "RCD",
+              "stock": 77,
+              "amps": 16,
+              "poles": 2,
+              "pack": 1,
+              "sku": "RCD-005",
+              "ma": 100,
+              "name": "УЗО 16 А 100 мА 2P",
+              "price": 218,
+              "similarity": 0.8603
+            }
+          ],
+          "status": "ambiguous"
+        }
+      ]
+    },
+    "rag_s": 0.010418416932225227
+  },
+  {
+    "id": "С07",
+    "context": {
+      "request": "Кабель ВВГнг-LS 3х2,5",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Кабель ВВГнг-LS 3х2,5",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "CAB",
+            "cores": 3,
+            "section": 2.5,
+            "kind": "ВВГнг-LS"
+          },
+          "candidates": [
+            {
+              "category": "CAB",
+              "name": "Кабель ВВГнг-LS 3x2.5",
+              "description": "Провод для подключения электрооборудования",
+              "sku": "CAB-032",
+              "section": 2.5,
+              "pack": 1,
+              "kind": "ВВГнг-LS",
+              "stock": 426,
+              "unit": "м",
+              "cores": 3,
+              "price": 1197,
+              "similarity": 0.9322
+            }
+          ],
+          "status": "candidate"
+        }
+      ]
+    },
+    "rag_s": 0.00749837514013052
+  },
+  {
+    "id": "П01",
+    "context": {
+      "request": "XYZ-999",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "XYZ-999",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "sku": "XYZ-999"
+          },
+          "candidates": [],
+          "status": "not_found"
+        }
+      ]
+    },
+    "rag_s": 0.00013341614976525307
+  },
+  {
+    "id": "П02",
+    "context": {
+      "request": "Гофра 999 мм",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Гофра 999 мм",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "category": "GOF",
+            "diameter": 999
+          },
+          "candidates": [],
+          "status": "not_found"
+        }
+      ]
+    },
+    "rag_s": 0.006144917104393244
+  },
+  {
+    "id": "П03",
+    "context": {
+      "request": "Холодильник двухкамерный",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Холодильник двухкамерный",
+          "quantity": null,
+          "unit": null,
+          "filters": {},
+          "candidates": [],
+          "status": "low_similarity",
+          "best_similarity": 0.8701
+        }
+      ]
+    },
+    "rag_s": 0.007412207778543234
+  },
+  {
+    "id": "П04",
+    "context": {
+      "request": "",
+      "currency": "RUB",
+      "items": []
+    },
+    "rag_s": 5.417037755250931e-06
+  },
+  {
+    "id": "П05",
+    "context": {
+      "request": "AUT-013 — 5 шт",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "AUT-013 — 5 шт",
+          "quantity": 5,
+          "unit": "шт",
+          "filters": {
+            "sku": "AUT-013"
+          },
+          "candidates": [
+            {
+              "unit": "шт",
+              "description": "Автомат на 10 ампер для защиты сети от перегрузки и короткого замыкания",
+              "price": 394,
+              "category": "AUT",
+              "poles": 3,
+              "pack": 1,
+              "name": "Автоматический выключатель Schneider B10 3P",
+              "sku": "AUT-013",
+              "stock": 0,
+              "curve": "B",
+              "amps": 10,
+              "brand": "Schneider"
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.00016979221254587173
+  },
+  {
+    "id": "П06",
+    "context": {
+      "request": "КБ-025 — 600 м",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "КБ-025 — 600 м",
+          "quantity": 600,
+          "unit": "м",
+          "filters": {
+            "sku": "КБ-025"
+          },
+          "candidates": [
+            {
+              "category": "CAB",
+              "name": "Кабель ВВГнг 3x2.5",
+              "sku": "КБ-025",
+              "price": 272,
+              "section": 2.5,
+              "unit": "м",
+              "stock": 500,
+              "description": "Провод для подключения электрооборудования",
+              "pack": 1,
+              "cores": 3,
+              "kind": "ВВГнг"
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.00014083320274949074
+  },
+  {
+    "id": "П07",
+    "context": {
+      "request": "КБ-025; XYZ-999; ГФ-20",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "КБ-025",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "sku": "КБ-025"
+          },
+          "candidates": [
+            {
+              "kind": "ВВГнг",
+              "section": 2.5,
+              "unit": "м",
+              "price": 272,
+              "category": "CAB",
+              "description": "Провод для подключения электрооборудования",
+              "name": "Кабель ВВГнг 3x2.5",
+              "cores": 3,
+              "pack": 1,
+              "sku": "КБ-025",
+              "stock": 500
+            }
+          ],
+          "status": "exact"
+        },
+        {
+          "source": "XYZ-999",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "sku": "XYZ-999"
+          },
+          "candidates": [],
+          "status": "not_found"
+        },
+        {
+          "source": "ГФ-20",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "sku": "ГФ-20"
+          },
+          "candidates": [
+            {
+              "diameter": 20,
+              "pack": 100,
+              "price": 1378,
+              "category": "GOF",
+              "name": "Гофра 20 мм ПВХ лёгкая",
+              "description": "Труба гофрированная для защиты кабеля",
+              "stock": 500,
+              "sku": "ГФ-20",
+              "unit": "бухта"
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.00042383279651403427
+  },
+  {
+    "id": "П08",
+    "context": {
+      "request": "Кабель КБ-025 3х1,5",
+      "currency": "RUB",
+      "items": [
+        {
+          "source": "Кабель КБ-025 3х1,5",
+          "quantity": null,
+          "unit": null,
+          "filters": {
+            "sku": "КБ-025"
+          },
+          "candidates": [
+            {
+              "description": "Провод для подключения электрооборудования",
+              "category": "CAB",
+              "unit": "м",
+              "pack": 1,
+              "name": "Кабель ВВГнг 3x2.5",
+              "sku": "КБ-025",
+              "section": 2.5,
+              "stock": 500,
+              "cores": 3,
+              "kind": "ВВГнг",
+              "price": 272
+            }
+          ],
+          "status": "exact"
+        }
+      ]
+    },
+    "rag_s": 0.0001404997892677784
+  }
+]

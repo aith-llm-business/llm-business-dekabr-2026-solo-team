@@ -1,0 +1,6 @@
+chromadb>=1.0,<2
+sentence-transformers>=4,<6
+transformers>=4.48,<5
+torch>=2.4,<3
+jupyterlab>=4,<5
+pytest>=8,<10

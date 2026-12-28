@@ -20,3 +20,9 @@ node_modules/
 .DS_Store
 .idea/
 .vscode/
+
+
+# Локальные веса, индекс и Jupyter
+.cache/
+chroma_db/
+.ipynb_checkpoints/
